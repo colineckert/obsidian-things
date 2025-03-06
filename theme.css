@@ -1781,7 +1781,7 @@ settings:
         title: H2 color
         type: variable-color
         format: hex
-        default: '#2E80F2'
+        default: '#'
     -
         id: h2-no-underline
         title: H2 underline
